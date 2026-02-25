@@ -39,6 +39,15 @@
         .delay-400 { animation-delay: 400ms; }
         .delay-500 { animation-delay: 500ms; }
 
+        @keyframes roll {
+            0% { opacity: 0; transform: translateY(20px); }
+            5%, 28% { opacity: 1; transform: translateY(0); }
+            33%, 100% { opacity: 0; transform: translateY(-20px); }
+        }
+        .animate-roll-1 { animation: roll 9s infinite; }
+        .animate-roll-2 { animation: roll 9s infinite 3s; }
+        .animate-roll-3 { animation: roll 9s infinite 6s; }
+
         @media (prefers-reduced-motion: reduce) {
             .animate-fade-in-up, .animate-fade-in, .animate-scale-in {
                 animation: none;
@@ -85,8 +94,12 @@
 
                 <!-- Headline -->
                 <h1 class="text-[56px] sm:text-[64px] md:text-[80px] font-bold text-[#111827] tracking-tight leading-tight text-balance mb-6 animate-fade-in-up delay-200">
-                    Speak naturally.<br>
-                    Document perfectly.
+                    Perfect documents for<br>
+                    <span class="inline-grid text-[#1A73E8]">
+                        <span class="col-start-1 row-start-1 opacity-0 animate-roll-1">project managers</span>
+                        <span class="col-start-1 row-start-1 opacity-0 animate-roll-2">foremen</span>
+                        <span class="col-start-1 row-start-1 opacity-0 animate-roll-3">interior designers</span>
+                    </span>
                 </h1>
 
                 <!-- Subheadline -->
